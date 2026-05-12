@@ -1,0 +1,166 @@
+[2026-04-20 20:30:12] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 20:30:14] [PDP] [DENY] user=alice action=read - ABAC: access denied outside working hours (current hour=20)
+[2026-04-20 20:30:14] [PDP] [DENY] user=bob action=read - ABAC: access denied outside working hours (current hour=20)
+[2026-04-20 20:30:14] [PDP] [DENY] user=carol action=read - ABAC: access denied outside working hours (current hour=20)
+[2026-04-20 20:30:14] [PDP] [DENY] user=carol action=delete - RBAC: role 'Employee' does not permit 'delete'
+[2026-04-20 20:30:14] [PDP] [DENY] user=bob action=read - ABAC: department isolation - user dept='Finance' cannot access resource dept='IT'
+[2026-04-20 20:30:14] [PDP] [DENY] user=carol action=read - ABAC: department isolation - user dept='HR' cannot access resource dept='Finance'
+[2026-04-20 20:43:19] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 20:43:20] [PDP] [DENY] nihad read - ABAC: outside working hours (20)
+[2026-04-20 20:43:20] [PDP] [DENY] ahmed read - ABAC: outside working hours (20)
+[2026-04-20 20:43:20] [PDP] [DENY] djazia read - ABAC: outside working hours (20)
+[2026-04-20 20:43:20] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 20:43:20] [PDP] [DENY] ahmed read - ABAC: department isolation
+[2026-04-20 20:43:20] [PDP] [DENY] djazia read - ABAC: department isolation
+[2026-04-20 20:49:40] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 20:50:59] [PDP] [DENY] nihad read - ABAC: outside working hours (20)
+[2026-04-20 20:51:26] [PDP] [DENY] nihad read - ABAC: outside working hours (20)
+[2026-04-20 20:53:32] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:35:08] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:36:05] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:45:52] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:53:17] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:57:07] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 21:57:46] [PDP] [DENY] nihad read - ABAC: service mismatch (Ticket for IT cannot access HR)
+[2026-04-20 22:01:29] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:01:30] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:01:30] [PDP] [DENY] ahmed read - ABAC: outside working hours (22)
+[2026-04-20 22:01:30] [PDP] [DENY] djazia read - ABAC: outside working hours (22)
+[2026-04-20 22:01:30] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:01:30] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:01:30] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:08] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:03:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] ahmed read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] djazia read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:03:09] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:09] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:09] [PDP] [DENY] amine read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:33] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:03:34] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] ahmed read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] djazia read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:03:34] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:34] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:34] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:34] [PDP] [DENY] amine read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:34] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:39] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:03:40] [PDP] [POLICY_MATCH] allow_admin_all
+[2026-04-20 22:03:40] [PDP] [ALLOW] nihad read
+[2026-04-20 22:03:40] [PDP] [ALLOW] ahmed read
+[2026-04-20 22:03:40] [PDP] [ALLOW] djazia read
+[2026-04-20 22:03:40] [PDP] [ALLOW] nihad read
+[2026-04-20 22:03:40] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:03:40] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:40] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:40] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:03:40] [PDP] [DENY] nihad read - ABAC SoD: IT staff restricted from Salary records
+[2026-04-20 22:03:40] [PDP] [DENY] amine read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:03:40] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:04:28] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:04:29] [PDP] [POLICY_MATCH] allow_admin_all
+[2026-04-20 22:04:29] [PDP] [ALLOW] nihad read
+[2026-04-20 22:04:29] [PDP] [ALLOW] ahmed read
+[2026-04-20 22:04:29] [PDP] [ALLOW] djazia read
+[2026-04-20 22:04:29] [PDP] [ALLOW] nihad read
+[2026-04-20 22:04:29] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:04:29] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:04:29] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:04:29] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:04:29] [PDP] [DENY] nihad read - ABAC SoD: IT staff restricted from Salary records
+[2026-04-20 22:04:29] [PDP] [DENY] amine read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:04:29] [PDP] [POLICY_MATCH] allow_admin_all
+[2026-04-20 22:04:29] [PDP] [ALLOW] nihad read
+[2026-04-20 22:05:07] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:05:08] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:05:09] [PDP] [POLICY_MATCH] allow_admin_all
+[2026-04-20 22:05:09] [PDP] [ALLOW] nihad read
+[2026-04-20 22:05:09] [PDP] [ALLOW] ahmed read
+[2026-04-20 22:05:09] [PDP] [ALLOW] djazia read
+[2026-04-20 22:05:09] [PDP] [ALLOW] nihad read
+[2026-04-20 22:05:09] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-20 22:05:09] [PDP] [DENY] ahmed read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:05:09] [PDP] [DENY] djazia read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:05:09] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:05:09] [PDP] [DENY] nihad read - ABAC SoD: IT staff restricted from Salary records
+[2026-04-20 22:05:09] [PDP] [DENY] amine read - ABAC: department isolation (User/Resource dept mismatch)
+[2026-04-20 22:05:09] [PDP] [POLICY_MATCH] allow_admin_all
+[2026-04-20 22:05:09] [PDP] [ALLOW] nihad read
+[2026-04-20 22:05:09] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:11:29] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:13:00] [PDP] [DENY] nihad read - ABAC: outside working hours (22)
+[2026-04-20 22:29:48] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:30:22] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:31:11] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:31:41] [PDP] [DENY] djazia write - RBAC: role 'Employee' denies 'write'
+[2026-04-20 22:39:30] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:44:00] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-20 22:45:04] [PDP] [DENY] nihad read - ABAC: service mismatch (Ticket for IT cannot access FINANCE)
+[2026-04-25 20:53:50] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 21:27:11] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 21:31:03] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 21:31:45] [PDP] [POLICY_MATCH] service_mismatch -> deny
+[2026-04-25 21:31:45] [PDP] [DENY] nihad read - ABAC: Service ticket must match resource department
+[2026-04-25 21:35:46] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 23:08:35] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 23:10:07] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 23:11:46] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 23:13:00] [PDP] [POLICY_MATCH] allow_admin_all -> allow
+[2026-04-25 23:13:00] [PDP] [ALLOW] nihad write
+[2026-04-25 23:13:47] [PDP] [POLICY_MATCH] service_mismatch -> deny
+[2026-04-25 23:13:47] [PDP] [DENY] nihad read - ABAC: Service ticket must match resource department
+[2026-04-25 23:56:14] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-25 23:56:42] [PDP] [POLICY_MATCH] service_mismatch -> deny
+[2026-04-25 23:56:42] [PDP] [DENY] nihad read - ABAC: Service ticket must match resource department
+[2026-04-25 23:57:54] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 05:30:31] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 07:02:17] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-26 07:02:17] [PDP] [DENY] nihad read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-26 07:10:17] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 07:12:04] [PDP] [POLICY_MATCH] service_mismatch -> deny
+[2026-04-26 07:12:04] [PDP] [DENY] nihad write - ABAC: Service ticket must match resource department
+[2026-04-26 07:34:29] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-26 07:34:29] [PDP] [DENY] nihad read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-26 07:43:15] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 07:51:39] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:13:56] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:16:33] [PDP] [POLICY_MATCH] insufficient_clearance -> deny
+[2026-04-26 08:16:33] [PDP] [DENY] ahmed read - ABAC: User clearance must be greater or equal to resource classification
+[2026-04-26 08:19:04] [PDP] [ALLOW] djazia read
+[2026-04-26 08:19:28] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-26 08:21:22] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:22:49] [PDP] [POLICY_MATCH] allow_admin_all -> allow
+[2026-04-26 08:22:49] [PDP] [ALLOW] nihad write
+[2026-04-26 08:24:12] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:26:15] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:28:04] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:28:42] [PDP] [ALLOW] nihad read
+[2026-04-26 08:33:52] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-26 08:57:50] [PDP] [ALLOW] djazia read
+[2026-04-26 09:52:28] [PDP] [ALLOW] nihad read
+[2026-04-26 10:20:05] [PDP] [ALLOW] djazia read
+[2026-04-26 11:04:22] [PDP] [ALLOW] djazia read
+[2026-04-26 11:05:35] [PDP] [DENY] djazia delete - RBAC: role 'Employee' denies 'delete'
+[2026-04-27 06:35:09] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-27 06:35:29] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-27 06:35:29] [PDP] [DENY] djazia read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-27 07:01:17] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-27 07:01:17] [PDP] [DENY] djazia read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-27 07:01:44] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-27 07:01:44] [PDP] [DENY] djazia read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-27 07:03:02] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-27 07:03:02] [PDP] [DENY] djazia read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-27 07:04:26] [PDP] [POLICY_MATCH] time_restriction -> deny
+[2026-04-27 07:04:26] [PDP] [DENY] djazia read - ABAC: Access allowed only during business hours (08:00-18:00)
+[2026-04-27 07:05:27] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-27 07:06:08] [PDP] [STARTUP] PDP running on port 8002
+[2026-04-27 07:06:28] [PDP] [ALLOW] djazia read

@@ -1,0 +1,9 @@
+{
+    "users": {
+        "nihad":   {"password": "nihad123",  "role": "Admin",    "department": "IT",         "clearance": "secret",       "location": "internal"},
+        "ahmed":     {"password": "ahmed123",    "role": "Manager",  "department": "Finance",    "clearance": "confidential", "location": "internal"},
+        "djazia":   {"password": "djazia123",  "role": "Employee", "department": "HR",         "clearance": "public",       "location": "internal"},
+        "amine":    {"password": "amine123",   "role": "Employee", "department": "Operations", "clearance": "public",       "location": "external"},
+        "yassine": {"password": "yassine123",   "role": "Employee", "department": "HR",         "clearance": "public",       "location": "external"}
+    }
+}

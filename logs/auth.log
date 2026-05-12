@@ -1,0 +1,343 @@
+[2026-04-20 20:30:12] [AUTH] [STARTUP] Auth Server (KDC) running on port 8001
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=alice role=Admin nonce=Ps-0mXOpvW16IqtaujNe2g==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=alice service=resource_server
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=bob role=Manager nonce=VnkpexxXhq7me2I68C-BsA==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=bob service=resource_server
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=carol role=Employee nonce=6dPNoOEaE_lz9WWa_jAimw==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=carol service=resource_server
+[2026-04-20 20:30:14] [AUTH] [LOGIN_FAIL] user=alice bad credentials
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=carol role=Employee nonce=vxGcEL9JW5m-wV1zcs9r7Q==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=carol service=resource_server
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=bob role=Manager nonce=_gcjwgI4rNx7aBFlGZDp-w==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=bob service=resource_server
+[2026-04-20 20:30:14] [AUTH] [LOGIN_OK] user=carol role=Employee nonce=7eKOaXVjx9W1_JY84v3rbA==
+[2026-04-20 20:30:14] [AUTH] [TICKET_ISSUED] user=carol service=resource_server
+[2026-04-20 20:43:19] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=nihad service=resource_server
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=ahmed service=resource_server
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=djazia service=resource_server
+[2026-04-20 20:43:20] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=djazia service=resource_server
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=ahmed service=resource_server
+[2026-04-20 20:43:20] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 20:43:20] [AUTH] [TICKET_ISSUED] user=djazia service=resource_server
+[2026-04-20 20:49:40] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 20:49:57] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 20:50:12] [AUTH] [LOGIN_FAIL] user=Nihad bad credentials
+[2026-04-20 20:50:33] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 20:50:47] [AUTH] [TICKET_ISSUED] user=nihad service=resource_server
+[2026-04-20 20:51:26] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 20:51:26] [AUTH] [TICKET_ISSUED] user=nihad service=resource_server
+[2026-04-20 20:53:32] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:35:08] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:35:54] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 21:36:05] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:36:16] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 21:45:52] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:46:02] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 21:46:20] [AUTH] [TICKET_ISSUED] user=nihad service=bb
+[2026-04-20 21:53:17] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:53:23] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 21:53:33] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-20 21:57:07] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 21:57:15] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 21:57:36] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-20 22:01:29] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:01:30] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:01:30] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:01:30] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:03:08] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-20 22:03:09] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=amine service=FINANCE
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:33] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-20 22:03:34] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=amine service=FINANCE
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:34] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:34] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:39] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-20 22:03:40] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=amine service=FINANCE
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:03:40] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:03:40] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:04:28] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-20 22:04:29] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=amine service=FINANCE
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:04:29] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:04:29] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:05:07] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:05:08] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-20 22:05:09] [AUTH] [LOGIN_FAIL] user=nihad bad credentials
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=ahmed service=IT
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=amine service=FINANCE
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-20 22:05:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:05:09] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:05:09] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:11:29] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:11:41] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:12:52] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-20 22:29:48] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:30:22] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:30:31] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:30:36] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:31:11] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:31:19] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-20 22:31:24] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-20 22:39:30] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:39:38] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:39:55] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-20 22:44:00] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-20 22:44:21] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-20 22:44:34] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-25 20:53:50] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 20:53:57] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 21:27:11] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 21:28:23] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 21:28:49] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-25 21:31:03] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 21:31:09] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 21:31:18] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-25 21:35:46] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 21:35:53] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 21:36:31] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-25 21:36:58] [AUTH] [TICKET_FAIL] service=HR Malformed ticket
+[2026-04-25 23:08:35] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 23:08:57] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:10:07] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 23:10:11] [AUTH] [LOGIN_FAIL] user=fuy bad credentials
+[2026-04-25 23:11:46] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 23:11:54] [AUTH] [LOGIN_FAIL] user=vhjv bad credentials
+[2026-04-25 23:12:06] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:12:41] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-25 23:13:24] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:13:35] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-25 23:56:14] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 23:56:26] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:56:32] [AUTH] [TICKET_ISSUED] user=nihad service=OPERATIONS
+[2026-04-25 23:56:48] [AUTH] [LOGIN_FAIL] user=gjeg bad credentials
+[2026-04-25 23:56:54] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:56:57] [AUTH] [TICKET_ISSUED] user=nihad service=BJHB
+[2026-04-25 23:57:54] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-25 23:58:02] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-25 23:58:08] [AUTH] [TICKET_FAIL] service='FHUEAO' does not exist
+[2026-04-26 05:30:31] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 07:01:48] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:01:54] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:10:17] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 07:10:23] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:10:25] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:20:46] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:22:20] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-26 07:23:42] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:23:44] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-26 07:34:13] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:34:22] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:35:51] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:36:17] [AUTH] [TICKET_FAIL] service=HR Ticket signature invalid - possible tampering
+[2026-04-26 07:38:44] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:38:48] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 07:39:46] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:39:50] [AUTH] [TICKET_ISSUED] user=djazia service=FINANCE
+[2026-04-26 07:41:13] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:41:13] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:41:29] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 07:41:45] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:41:45] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:42:35] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 07:43:15] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:43:15] [AUTH] [TICKET_FORBIDDEN] user=nihad (Dept: IT) not authorized for service=HR
+[2026-04-26 07:43:29] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:43:29] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 07:44:06] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:44:15] [AUTH] [TICKET_FORBIDDEN] user=djazia (Dept: HR) not authorized for service=IT
+[2026-04-26 07:47:13] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 07:51:51] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:51:51] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:53:23] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:53:26] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 07:53:49] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:53:53] [AUTH] [TICKET_FORBIDDEN] user=djazia (Dept: HR) not authorized for service=OPERATIONS
+[2026-04-26 07:54:00] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:54:03] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-26 07:54:22] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 07:54:24] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-26 07:54:48] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 07:54:57] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 08:03:47] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:03:49] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 08:04:27] [AUTH] [LOGIN_OK] user=amine role=Employee
+[2026-04-26 08:04:30] [AUTH] [TICKET_ISSUED] user=amine service=OPERATIONS
+[2026-04-26 08:07:42] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:08:19] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:08:22] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-26 08:08:57] [AUTH] [LOGIN_OK] user=yassine role=Employee
+[2026-04-26 08:08:59] [AUTH] [TICKET_ISSUED] user=yassine service=HR
+[2026-04-26 08:13:56] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:16:22] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-26 08:16:27] [AUTH] [TICKET_ISSUED] user=ahmed service=FINANCE
+[2026-04-26 08:18:56] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 08:18:58] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 08:19:12] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 08:19:20] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 08:20:05] [AUTH] [LOGIN_OK] user=ahmed role=Manager
+[2026-04-26 08:20:10] [AUTH] [TICKET_FORBIDDEN] user=ahmed (Dept: Finance) not authorized for service=IT
+[2026-04-26 08:20:41] [AUTH] [LOGIN_FAIL] user=NIHAD bad credentials
+[2026-04-26 08:20:56] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:20:58] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-26 08:21:22] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:22:38] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:22:42] [AUTH] [TICKET_ISSUED] user=nihad service=IT
+[2026-04-26 08:24:12] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:24:46] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:24:51] [AUTH] [TICKET_ISSUED] user=nihad service=HR
+[2026-04-26 08:26:15] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:28:04] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:28:32] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 08:28:37] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-26 08:33:52] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-26 08:57:42] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 08:57:44] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 09:52:17] [AUTH] [LOGIN_OK] user=nihad role=Admin
+[2026-04-26 09:52:23] [AUTH] [TICKET_ISSUED] user=nihad service=FINANCE
+[2026-04-26 10:19:55] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 10:19:59] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 11:03:58] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 11:04:10] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 11:05:24] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-26 11:05:29] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-26 11:06:33] [AUTH] [LOGIN_FAIL] user=ninihad bad credentials
+[2026-04-27 06:35:09] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-27 06:35:19] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 06:35:22] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-27 07:01:09] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 07:01:11] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-27 07:01:35] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 07:01:37] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-27 07:02:54] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 07:02:57] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-27 07:04:20] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 07:04:22] [AUTH] [TICKET_ISSUED] user=djazia service=HR
+[2026-04-27 07:05:27] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-27 07:06:08] [AUTH] [STARTUP] Auth Server running on port 8001
+[2026-04-27 07:06:17] [AUTH] [LOGIN_OK] user=djazia role=Employee
+[2026-04-27 07:06:19] [AUTH] [TICKET_ISSUED] user=djazia service=HR

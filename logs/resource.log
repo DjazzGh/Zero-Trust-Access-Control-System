@@ -1,0 +1,174 @@
+[2026-04-20 20:30:12] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=alice action=read resource=r001 -> DENY
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=bob action=read resource=r002 -> DENY
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=carol action=read resource=r001 -> DENY
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=carol action=delete resource=r001 -> DENY
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=bob action=read resource=r003 -> DENY
+[2026-04-20 20:30:14] [RESOURCE] [AUTHZ] user=carol action=read resource=r002 -> DENY
+[2026-04-20 20:43:19] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] ahmed read r002 -> DENY
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 20:43:20] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 20:49:20] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 20:49:40] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 20:50:59] [RESOURCE] [AUTHZ] nihad read r002 -> DENY
+[2026-04-20 20:51:26] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 20:51:26] [RESOURCE] [AUTH_FAIL] Replay attack: service ticket nonce already used
+[2026-04-20 20:53:32] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:35:08] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:36:05] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:45:52] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:53:17] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:53:55] [RESOURCE] [DENY] Service Mismatch: Ticket for 'IT' cannot access 'FINANCE' resources
+[2026-04-20 21:57:07] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 21:57:46] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:01:29] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] ahmed read r002 -> DENY
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:01:30] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:03:08] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] ahmed read r002 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] nihad read r002 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] amine read r002 -> DENY
+[2026-04-20 22:03:09] [RESOURCE] [AUTH_FAIL] Ticket signature invalid - possible tampering
+[2026-04-20 22:03:09] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:33] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] ahmed read r002 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] nihad read r002 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] amine read r002 -> DENY
+[2026-04-20 22:03:34] [RESOURCE] [AUTH_FAIL] Ticket signature invalid - possible tampering
+[2026-04-20 22:03:34] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:39] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] nihad read r001 -> ALLOW
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] ahmed read r002 -> ALLOW
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] djazia read r001 -> ALLOW
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] nihad read r002 -> ALLOW
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] amine read r002 -> DENY
+[2026-04-20 22:03:40] [RESOURCE] [AUTH_FAIL] Ticket signature invalid - possible tampering
+[2026-04-20 22:03:40] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:04:28] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] nihad read r001 -> ALLOW
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] ahmed read r002 -> ALLOW
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] djazia read r001 -> ALLOW
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] nihad read r002 -> ALLOW
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] amine read r002 -> DENY
+[2026-04-20 22:04:29] [RESOURCE] [SUSPICIOUS] Ticket signature invalid - possible tampering
+[2026-04-20 22:04:29] [RESOURCE] [AUTHZ] nihad read r001 -> ALLOW
+[2026-04-20 22:04:29] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-20 22:05:07] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:05:08] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] nihad read r001 -> ALLOW
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] ahmed read r002 -> ALLOW
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] djazia read r001 -> ALLOW
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] nihad read r002 -> ALLOW
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] djazia delete r001 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] ahmed read r003 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] djazia read r002 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] amine read r002 -> DENY
+[2026-04-20 22:05:09] [RESOURCE] [SUSPICIOUS] Ticket signature invalid - possible tampering
+[2026-04-20 22:05:09] [RESOURCE] [AUTHZ] nihad read r001 -> ALLOW
+[2026-04-20 22:05:09] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-20 22:05:09] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:11:29] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:13:00] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-20 22:29:48] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:30:22] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:31:11] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:31:41] [RESOURCE] [AUTHZ] djazia write r002 -> DENY
+[2026-04-20 22:39:30] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:44:00] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-20 22:45:04] [RESOURCE] [AUTHZ] nihad read r002 -> DENY
+[2026-04-25 20:53:50] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 21:27:11] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 21:31:03] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 21:31:45] [RESOURCE] [AUTHZ] nihad read r003 -> DENY
+[2026-04-25 21:33:57] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-25 21:35:46] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 23:08:35] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 23:10:07] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 23:11:46] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 23:13:00] [RESOURCE] [AUTHZ] nihad write r002 -> ALLOW
+[2026-04-25 23:13:00] [RESOURCE] [CREATE] nihad created r002
+[2026-04-25 23:13:47] [RESOURCE] [AUTHZ] nihad read r004 -> DENY
+[2026-04-25 23:56:14] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-25 23:56:42] [RESOURCE] [AUTHZ] nihad read r003 -> DENY
+[2026-04-25 23:57:54] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 05:30:31] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 07:02:17] [RESOURCE] [AUTHZ] nihad read r001 -> DENY
+[2026-04-26 07:10:17] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 07:12:04] [RESOURCE] [AUTHZ] nihad write r004 -> DENY
+[2026-04-26 07:34:29] [RESOURCE] [AUTHZ] nihad read r005 -> DENY
+[2026-04-26 07:35:30] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 07:43:15] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 07:51:40] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 07:54:10] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 07:54:30] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 07:55:03] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 08:03:55] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 08:04:35] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 08:07:42] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:08:30] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 08:09:05] [RESOURCE] [SUSPICIOUS] Replay attack: ticket nonce already used
+[2026-04-26 08:13:56] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:16:33] [RESOURCE] [AUTHZ] ahmed read r014 -> DENY
+[2026-04-26 08:19:05] [RESOURCE] [AUTHZ] djazia read r001 -> ALLOW
+[2026-04-26 08:19:28] [RESOURCE] [AUTHZ] djazia delete r007 -> DENY
+[2026-04-26 08:21:22] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:22:49] [RESOURCE] [AUTHZ] nihad write r040 -> ALLOW
+[2026-04-26 08:22:49] [RESOURCE] [CREATE] nihad created r040
+[2026-04-26 08:24:12] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:24:56] [RESOURCE] [PDP_ERROR] Remote end closed connection without response
+[2026-04-26 08:24:56] [RESOURCE] [AUTHZ] nihad read r007 -> DENY
+[2026-04-26 08:26:15] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:28:04] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:28:42] [RESOURCE] [AUTHZ] nihad read r014 -> ALLOW
+[2026-04-26 08:33:52] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-26 08:57:50] [RESOURCE] [AUTHZ] djazia read r007 -> ALLOW
+[2026-04-26 09:52:28] [RESOURCE] [AUTHZ] nihad read r002 -> ALLOW
+[2026-04-26 10:18:32] [RESOURCE] [AUTH_FAIL] Service ticket expired
+[2026-04-26 10:19:36] [RESOURCE] [AUTH_FAIL] Service ticket expired
+[2026-04-26 10:20:05] [RESOURCE] [AUTHZ] djazia read r007 -> ALLOW
+[2026-04-26 10:21:12] [RESOURCE] [SUSPICIOUS] Replay attack: authenticator already used
+[2026-04-26 11:04:22] [RESOURCE] [AUTHZ] djazia read r001 -> ALLOW
+[2026-04-26 11:05:35] [RESOURCE] [AUTHZ] djazia delete r006 -> DENY
+[2026-04-27 06:35:09] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-27 06:35:29] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-27 07:01:17] [RESOURCE] [AUTHZ] djazia read r001 -> DENY
+[2026-04-27 07:01:44] [RESOURCE] [AUTHZ] djazia read r007 -> DENY
+[2026-04-27 07:03:02] [RESOURCE] [AUTHZ] djazia read r007 -> DENY
+[2026-04-27 07:04:26] [RESOURCE] [AUTHZ] djazia read r007 -> DENY
+[2026-04-27 07:05:28] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-27 07:06:08] [RESOURCE] [STARTUP] Resource Server running on port 8003
+[2026-04-27 07:06:28] [RESOURCE] [AUTHZ] djazia read r007 -> ALLOW

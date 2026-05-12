@@ -1,0 +1,66 @@
+
+
+services:
+  auth-service:
+    build: .
+    image: iam-service:latest
+    command: python auth_service/auth_server.py
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./logs:/app/logs
+      - ./auth_service:/app/auth_service
+      - ./lib:/app/lib
+    environment:
+      - PYTHONPATH=/app
+      - TZ=CET
+
+  pdp-service:
+    build: .
+    image: iam-service:latest
+    command: python pdp_service/pdp_server.py
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./logs:/app/logs
+      - ./pdp_service:/app/pdp_service
+    environment:
+      - PYTHONPATH=/app
+      - TZ=CET
+
+  resource-service:
+    build: .
+    image: iam-service:latest
+    command: python resource_service/resource_server.py
+    ports:
+      - "8003:8003"
+    volumes:
+      - ./logs:/app/logs
+      - ./resource_service:/app/resource_service
+      - ./lib:/app/lib
+    environment:
+      - PYTHONPATH=/app
+      - PDP_URL=http://pdp-service:8002/evaluate
+      - TZ=CET
+    depends_on:
+      - pdp-service
+
+  # This service allows running the interactive client inside Docker
+  # Usage: docker-compose run iam-client
+  iam-client:
+    build: .
+    image: iam-service:latest
+    command: python main.py
+    environment:
+      - PYTHONPATH=/app
+      - AUTH_URL=http://auth-service:8001
+      - PDP_URL=http://pdp-service:8002
+      - RES_URL=http://resource-service:8003
+      - SKIP_SERVERS=true
+      - TZ=CET
+    depends_on:
+      - auth-service
+      - pdp-service
+      - resource-service
+    stdin_open: true
+    tty: true

@@ -1,0 +1,91 @@
+{
+
+  "rbac_data": {
+    "roles": {
+      "Admin": ["read", "write", "delete"],
+      "Manager": ["read", "write"],
+      "Employee": ["read"]
+    },
+    "hierarchy": {
+      "Admin": ["Manager", "Employee"],
+      "Manager": ["Employee"],
+      "Employee": []
+    }
+  },
+  "clearance_levels": ["public", "confidential", "secret"],
+  "policies": [
+
+    {
+      "name": "department_isolation",
+      "description": "Users must be in the same department as the resource (Admin bypass)",
+      "effect": "deny",
+      "condition": {
+        "user.role": {
+          "$ne": "Admin"
+        },
+        "user.department": {
+          "$ne_attr": "resource.department"
+        }
+      }
+    },
+    {
+      "name": "service_mismatch",
+      "description": "Service ticket must match resource department",
+      "effect": "deny",
+      "condition": {
+        "user.requested_service": {
+          "$ne_attr": "resource.department"
+        }
+      }
+    },
+    {
+      "name": "insufficient_clearance",
+      "description": "User clearance must be greater or equal to resource classification",
+      "effect": "deny",
+      "condition": {
+        "user.clearance": {
+          "$lt_clearance": "resource.classification"
+        }
+      }
+    },
+    {
+      "name": "deny_external_secret",
+      "description": "External users cannot access secret resources.",
+      "effect": "deny",
+      "condition": {
+        "resource.classification": "secret",
+        "user.location": "external"
+      }
+    },
+
+    {
+      "name": "time_restriction",
+      "description": "Access allowed only during business hours (07:00-18:00)",
+      "effect": "deny",
+      "condition": {
+        "env.hour": {
+          "$outside_range": [7, 18]
+        }
+      }
+    },
+    {
+      "name": "sod_admin_hr_delete",
+      "description": "Separation of Duties: Admins cannot delete HR resources",
+      "effect": "deny",
+      "condition": {
+        "user.role": "Admin",
+        "resource.department": "HR",
+        "action": "delete"
+      }
+    },
+    {
+      "name": "allow_admin_all",
+      "description": "Admin users are allowed to access all public resources explicitly.",
+      "effect": "allow",
+      "condition": {
+        "user.role": "Admin",
+        "resource.classification": "public"
+      }
+    }
+  ]
+}
